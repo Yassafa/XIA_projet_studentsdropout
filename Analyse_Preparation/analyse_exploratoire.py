@@ -7,7 +7,7 @@ DATA_PATH = Path(__file__).resolve().parents[1] / "data.csv"
 OUTPUT_DIR = Path(__file__).resolve().parent / "resultats_exploratoires"
 TARGET_COLUMN = "Target"
 NUMERIC_COLUMNS = [
-    "Previous qualification",
+    "Previous qualification (grade)",
     "Admission grade",
     "Age at enrollment",
     "Curricular units 1st sem (credited)",
@@ -47,8 +47,8 @@ def main() -> None:
     )
 
     numeric_data = data[NUMERIC_COLUMNS]
-    descriptive_stats = numeric_data.describe().T
-    correlation_matrix = numeric_data.corr()
+    descriptive_stats = numeric_data.describe().T.round(2)
+    correlation_matrix = numeric_data.corr().round(2)
 
     nonzero_counts = target_counts[target_counts > 0]
     if nonzero_counts.empty:
