@@ -31,6 +31,15 @@ X_scaled = scaler.fit_transform(X)
 
 X_train, X_test, y_train, y_test = train_test_split(X_scaled, y_encoded, test_size=0.30, random_state=42,stratify=y_encoded)
 
+# Save train and test sets to CSV files
+train_data = pd.DataFrame(X_train, columns=X.columns)
+train_data['Target'] = y_train.values
+train_data.to_csv('train_data.csv', index=False)
+
+test_data = pd.DataFrame(X_test, columns=X.columns)
+test_data['Target'] = y_test.values
+test_data.to_csv('test_data.csv', index=False)
+
 models_and_grids = {
     'Logistic Regression': {
         'model': LogisticRegression(max_iter=1000, random_state=42),
@@ -97,20 +106,20 @@ for name, config in models_and_grids.items():
 
 
     start_train = time.time()
-    grid_search.fit(X_scaled, y_encoded)
+    grid_search.fit(X_train, y_train)
     end_train = time.time()
 
     training_time = end_train - start_train
     best_model = grid_search.best_estimator_
 
     start_infer = time.time()
-    y_pred = best_model.predict(X_scaled)
+    y_pred = best_model.predict(X_test)
     end_infer = time.time()
     inference_time = end_infer - start_infer
-    f1_macro = f1_score(y_encoded, y_pred, average='macro')
-    recall_macro = recall_score(y_encoded, y_pred, average='macro')
-    accuracy = accuracy_score(y_encoded, y_pred)
-    cm = confusion_matrix(y_encoded, y_pred)
+    f1_macro = f1_score(y_test, y_pred, average='macro')
+    recall_macro = recall_score(y_test, y_pred, average='macro')
+    accuracy = accuracy_score(y_test, y_pred)
+    cm = confusion_matrix(y_test, y_pred)
 
     results[name] = {
         'Params': grid_search.best_params_,
