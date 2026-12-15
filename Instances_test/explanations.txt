@@ -1,0 +1,290 @@
+<explication_xai methode="SHAP" classe="Enrolled" instance="886">
++0.33 Application_order = 0.9684140695650034 (augmente le risque de Enrolled)
++0.28 Curricular_units_2nd_sem_approved = -0.4763115952457745 (augmente le risque de Enrolled)
++0.19 Curricular_units_2nd_sem_evaluations = 0.7439405572972032 (augmente le risque de Enrolled)
++0.16 Curricular_units_1st_sem_approved = -0.551603750376436 (augmente le risque de Enrolled)
++0.09 Father_s_occupation = -0.15963159858607814 (augmente le risque de Enrolled)
++0.08 Previous_qualification_grade = -0.9565076038994943 (augmente le risque de Enrolled)
++0.08 Tuition_fees_up_to_date = 0.3681353201786524 (augmente le risque de Enrolled)
+autres variables : contribution totale +0.05
+</explication_xai>
+
+<explication_xai methode="SHAP" classe="Dropout" instance="391">
++1.04 Curricular_units_2nd_sem_approved = -1.1397884520994601 (augmente le risque de Dropout)
+-0.30 Course = -0.40838902785740516 (diminue le risque de Dropout)
+-0.29 Tuition_fees_up_to_date = 0.3681353201786524 (diminue le risque de Dropout)
++0.26 Curricular_units_1st_sem_approved = -0.8748216300672113 (augmente le risque de Dropout)
++0.15 Curricular_units_1st_sem_grade = -0.1323159688549327 (augmente le risque de Dropout)
+-0.12 Displaced = -1.101913886932284 (diminue le risque de Dropout)
+-0.12 Curricular_units_2nd_sem_enrolled = -0.5611610991668988 (diminue le risque de Dropout)
+autres variables : contribution totale -0.16
+</explication_xai>
+
+<explication_xai methode="SHAP" classe="Dropout" instance="740">
++1.99 Tuition_fees_up_to_date = -2.7163924382879365 (augmente le risque de Dropout)
+-0.61 Curricular_units_2nd_sem_approved = 0.518903690034754 (diminue le risque de Dropout)
++0.34 Debtor = 2.791993665506893 (augmente le risque de Dropout)
+-0.18 Scholarship_holder = 1.739390038779793 (diminue le risque de Dropout)
+-0.15 Previous_qualification_grade = 0.25682316499696123 (diminue le risque de Dropout)
++0.13 Displaced = 0.9075119316119963 (augmente le risque de Dropout)
+-0.13 Course = 0.10340422529532721 (diminue le risque de Dropout)
+autres variables : contribution totale -0.29
+</explication_xai>
+
+<explication_xai methode="SHAP" classe="Dropout" instance="393">
+-0.50 Curricular_units_2nd_sem_approved = 0.1871652616079112 (diminue le risque de Dropout)
++0.38 Curricular_units_1st_sem_approved = -0.22838587068566077 (augmente le risque de Dropout)
++0.25 Gender = 1.3576404754825118 (augmente le risque de Dropout)
+-0.24 Course = 0.07093249427143226 (diminue le risque de Dropout)
+-0.22 Tuition_fees_up_to_date = 0.3681353201786524 (diminue le risque de Dropout)
++0.19 Curricular_units_2nd_sem_evaluations = 0.7439405572972032 (augmente le risque de Dropout)
++0.19 Curricular_units_2nd_sem_enrolled = -0.10572600419086485 (augmente le risque de Dropout)
+autres variables : contribution totale +0.17
+</explication_xai>
+
+<explication_xai methode="SHAP" classe="Enrolled" instance="999">
++0.28 Curricular_units_2nd_sem_evaluations = 0.9972651436182337 (augmente le risque de Enrolled)
++0.16 Curricular_units_1st_sem_approved = -0.22838587068566077 (augmente le risque de Enrolled)
++0.14 Curricular_units_2nd_sem_approved = -0.4763115952457745 (augmente le risque de Enrolled)
++0.09 Scholarship_holder = -0.5749141812387947 (augmente le risque de Enrolled)
++0.08 Age_at_enrollment = -0.2985576917271264 (augmente le risque de Enrolled)
++0.08 Tuition_fees_up_to_date = 0.3681353201786524 (augmente le risque de Enrolled)
++0.06 Curricular_units_1st_sem_evaluations = 0.646371486711903 (augmente le risque de Enrolled)
+autres variables : contribution totale +0.14
+</explication_xai>
+
+<explication_xai methode="SHAP" classe="Graduate" instance="791">
+-1.16 Curricular_units_2nd_sem_approved = -1.471526880526303 (diminue le risque de Graduate)
++1.01 Curricular_units_1st_sem_enrolled = -2.5285596421889753 (augmente le risque de Graduate)
++0.41 Course = -4.209520168460512 (augmente le risque de Graduate)
+-0.30 Curricular_units_1st_sem_approved = -1.5212573894487618 (diminue le risque de Graduate)
+-0.23 Curricular_units_2nd_sem_grade = -1.963488622985818 (diminue le risque de Graduate)
++0.23 Nacionality = 5.659288706733362 (augmente le risque de Graduate)
+-0.23 Previous_qualification_grade = -0.12234270028318116 (diminue le risque de Graduate)
+autres variables : contribution totale +0.46
+</explication_xai>
+
+<explication_xai methode="SHAP" classe="Dropout" instance="204">
++1.82 Tuition_fees_up_to_date = -2.7163924382879365 (augmente le risque de Dropout)
++0.91 Curricular_units_2nd_sem_approved = -1.471526880526303 (augmente le risque de Dropout)
++0.28 GDP = 0.14012166938988344 (augmente le risque de Dropout)
+-0.23 Previous_qualification_grade = 1.3184875877813598 (diminue le risque de Dropout)
+-0.21 Course = 0.1106740158230649 (diminue le risque de Dropout)
+-0.17 Admission_grade = 1.216950118439301 (diminue le risque de Dropout)
++0.13 Curricular_units_1st_sem_enrolled = -0.5123475631283743 (augmente le risque de Dropout)
+autres variables : contribution totale +0.03
+</explication_xai>
+
+<explication_xai methode="SHAP" classe="Dropout" instance="723">
++1.67 Curricular_units_2nd_sem_approved = -1.471526880526303 (augmente le risque de Dropout)
++0.24 Curricular_units_1st_sem_approved = -1.1980395097579866 (augmente le risque de Dropout)
+-0.22 Tuition_fees_up_to_date = 0.3681353201786524 (diminue le risque de Dropout)
+-0.18 Unemployment_rate = -0.8132528877299118 (diminue le risque de Dropout)
++0.16 Curricular_units_2nd_sem_grade = -1.963488622985818 (augmente le risque de Dropout)
+-0.15 Course = -0.40838902785740516 (diminue le risque de Dropout)
+-0.14 Inflation_rate = -1.4668709745115993 (diminue le risque de Dropout)
+autres variables : contribution totale +0.32
+</explication_xai>
+
+<explication_xai methode="SHAP" classe="Dropout" instance="785">
++1.60 Curricular_units_2nd_sem_approved = -1.471526880526303 (augmente le risque de Dropout)
++0.35 Course = 0.39419584640483424 (augmente le risque de Dropout)
++0.27 Debtor = 2.791993665506893 (augmente le risque de Dropout)
+-0.19 Displaced = -1.101913886932284 (diminue le risque de Dropout)
++0.15 Unemployment_rate = 1.476924272807967 (augmente le risque de Dropout)
+-0.15 Tuition_fees_up_to_date = 0.3681353201786524 (diminue le risque de Dropout)
++0.14 Curricular_units_1st_sem_enrolled = -0.109105147316254 (augmente le risque de Dropout)
+autres variables : contribution totale -0.08
+</explication_xai>
+
+<explication_xai methode="SHAP" classe="Enrolled" instance="429">
++0.88 Mother_s_occupation = 5.339302652454456 (augmente le risque de Enrolled)
++0.22 Curricular_units_2nd_sem_evaluations = 1.250589729939264 (augmente le risque de Enrolled)
++0.20 Curricular_units_1st_sem_approved = 0.09483200900511447 (augmente le risque de Enrolled)
++0.13 Curricular_units_2nd_sem_approved = -0.8080500236726174 (augmente le risque de Enrolled)
++0.12 Curricular_units_1st_sem_evaluations = 0.646371486711903 (augmente le risque de Enrolled)
++0.11 Gender = 1.3576404754825118 (augmente le risque de Enrolled)
++0.09 Application_order = -0.5540677512436588 (augmente le risque de Enrolled)
+autres variables : contribution totale +0.28
+</explication_xai>
+
+<explication_xai methode="SHAP" classe="Enrolled" instance="1162">
++0.66 Mother_s_occupation = 4.998590593113626 (augmente le risque de Enrolled)
++0.24 Curricular_units_1st_sem_evaluations = 0.646371486711903 (augmente le risque de Enrolled)
++0.24 Curricular_units_2nd_sem_evaluations = 0.7439405572972032 (augmente le risque de Enrolled)
+-0.23 Admission_grade = 2.280459297461435 (diminue le risque de Enrolled)
++0.21 Curricular_units_1st_sem_approved = -0.8748216300672113 (augmente le risque de Enrolled)
++0.20 Curricular_units_2nd_sem_approved = -0.8080500236726174 (augmente le risque de Enrolled)
++0.18 Curricular_units_2nd_sem_grade = 0.1477470098307431 (augmente le risque de Enrolled)
+autres variables : contribution totale +0.07
+</explication_xai>
+
+<explication_xai methode="SHAP" classe="Graduate" instance="626">
++0.98 Curricular_units_2nd_sem_approved = 1.1823805468884399 (augmente le risque de Graduate)
++0.52 Scholarship_holder = 1.739390038779793 (augmente le risque de Graduate)
++0.42 Curricular_units_1st_sem_approved = 0.741267768386665 (augmente le risque de Graduate)
++0.17 Age_at_enrollment = -0.562167955812708 (augmente le risque de Graduate)
+-0.16 Curricular_units_1st_sem_enrolled = 0.2941372684958662 (diminue le risque de Graduate)
+-0.15 Curricular_units_1st_sem_evaluations = 0.16774608588949805 (diminue le risque de Graduate)
+-0.13 Application_order = 2.4908958903736655 (diminue le risque de Graduate)
+autres variables : contribution totale +0.00
+</explication_xai>
+
+<explication_xai methode="SHAP" classe="Graduate" instance="198">
++0.90 Curricular_units_2nd_sem_approved = 1.1823805468884399 (augmente le risque de Graduate)
++0.55 Curricular_units_1st_sem_approved = 0.741267768386665 (augmente le risque de Graduate)
+-0.16 Curricular_units_1st_sem_evaluations = 0.4070587863007005 (diminue le risque de Graduate)
+-0.16 Scholarship_holder = -0.5749141812387947 (diminue le risque de Graduate)
++0.13 Age_at_enrollment = -0.6939730878554988 (augmente le risque de Graduate)
+-0.09 Curricular_units_1st_sem_enrolled = 0.2941372684958662 (diminue le risque de Graduate)
+-0.07 Admission_grade = -0.1297011147380756 (diminue le risque de Graduate)
+autres variables : contribution totale +0.01
+</explication_xai>
+
+<explication_xai methode="SHAP" classe="Graduate" instance="419">
++0.74 Curricular_units_2nd_sem_approved = 0.518903690034754 (augmente le risque de Graduate)
++0.35 Scholarship_holder = 1.739390038779793 (augmente le risque de Graduate)
++0.24 Course = 0.1848258792059892 (augmente le risque de Graduate)
++0.18 Curricular_units_1st_sem_approved = 0.4180498886958897 (augmente le risque de Graduate)
+-0.13 Admission_grade = -0.3783136500938986 (diminue le risque de Graduate)
+-0.12 Curricular_units_1st_sem_evaluations = 0.16774608588949805 (diminue le risque de Graduate)
++0.10 Curricular_units_2nd_sem_evaluations = -0.2693577879869185 (augmente le risque de Graduate)
+autres variables : contribution totale +0.16
+</explication_xai>
+
+<explication_xai methode="SHAP" classe="Graduate" instance="587">
++0.75 Curricular_units_2nd_sem_approved = 0.518903690034754 (augmente le risque de Graduate)
++0.24 Curricular_units_1st_sem_approved = 0.4180498886958897 (augmente le risque de Graduate)
++0.22 Curricular_units_1st_sem_evaluations = -0.5501920153441094 (augmente le risque de Graduate)
++0.17 Curricular_units_2nd_sem_grade = 1.1073995702019073 (augmente le risque de Graduate)
+-0.15 Admission_grade = 0.5470774537305555 (diminue le risque de Graduate)
+-0.14 Scholarship_holder = -0.5749141812387947 (diminue le risque de Graduate)
+-0.09 Mother_s_occupation = -0.3013747744104057 (diminue le risque de Graduate)
+autres variables : contribution totale +0.19
+</explication_xai>
+
+<explication_xai methode="Anchors" classe="Enrolled" instance="886" precision="0.733" couverture="0.001">
+SI Curricular units 1st sem (approved) <= -0.55 ET Curricular units 2nd sem (evaluations) > -0.02 ET Curricular units 1st sem (enrolled) <= -0.51 ET Curricular units 2nd sem (grade) <= 0.38 ET -0.81 < Curricular units 2nd sem (approved) <= 0.19 ET Age at enrollment <= 0.23 ET Scholarship holder <= -0.57 ET Application mode <= -0.10 ET Mother's qualification <= -0.04 ET Curricular units 1st sem (grade) <= 0.57 ET Mother's occupation <= -0.26 ET Curricular units 2nd sem (credited) <= -0.28 ET Unemployment rate > -0.81 ET Admission grade <= 0.55 ET Marital status <= -0.29 ET GDP <= 0.79 ET Daytime/evening attendance <= 0.35 ET Previous qualification <= -0.35 ET Gender <= 1.36 ET Tuition fees up to date <= 0.37 ET Nacionality <= -0.13 ET Displaced <= 0.91 ET Curricular units 1st sem (credited) <= -0.30 ET Inflation rate > -0.67 ALORS Enrolled
+</explication_xai>
+
+<explication_xai methode="Anchors" classe="Dropout" instance="391" precision="0.951" couverture="0.077">
+SI Curricular units 2nd sem (approved) <= -0.81 ET Curricular units 1st sem (enrolled) > -0.51 ET Curricular units 2nd sem (grade) <= 0.10 ET Father's qualification > -1.26 ALORS Dropout
+</explication_xai>
+
+<explication_xai methode="Anchors" classe="Dropout" instance="740" precision="0.754" couverture="0.068">
+SI Curricular units 2nd sem (approved) <= 0.52 ET Debtor > -0.36 ET Curricular units 1st sem (grade) <= 0.35 ALORS Dropout
+</explication_xai>
+
+<explication_xai methode="Anchors" classe="Dropout" instance="393" precision="0.897" couverture="0.000">
+SI Curricular units 2nd sem (approved) <= 0.19 ET Previous qualification > -0.35 ET Curricular units 1st sem (grade) <= 0.35 ET Age at enrollment > -0.56 ET Scholarship holder <= -0.57 ET Application mode > -0.10 ET Displaced <= 0.91 ET Nacionality <= -0.13 ET -0.23 < Mother's occupation <= -0.07 ET Curricular units 2nd sem (grade) <= 0.38 ET Previous qualification (grade) <= 0.04 ET -0.74 < Gender <= 1.36 ET Application order <= -0.55 ET Educational special needs <= -0.11 ET Curricular units 1st sem (approved) <= 0.09 ET Father's qualification <= 0.96 ET Mother's qualification > -1.13 ET International <= -0.16 ET Daytime/evening attendance <= 0.35 ET GDP <= 0.14 ET Curricular units 1st sem (without evaluations) <= -0.20 ET Curricular units 2nd sem (enrolled) > -0.56 ET Unemployment rate > 0.88 ET Curricular units 2nd sem (evaluations) > 0.49 ET Curricular units 1st sem (evaluations) > 0.41 ET Admission grade <= 0.55 ET Father's occupation <= -0.28 ALORS Dropout
+</explication_xai>
+
+<explication_xai methode="Anchors" classe="Enrolled" instance="999" precision="0.841" couverture="0.000">
+SI Curricular units 1st sem (approved) <= 0.09 ET Curricular units 2nd sem (evaluations) > 0.49 ET -0.43 < Age at enrollment <= 0.23 ET -0.81 < Curricular units 2nd sem (approved) <= 0.19 ET Daytime/evening attendance <= 0.35 ET Marital status <= -0.29 ET Nacionality <= -0.13 ET International <= -0.16 ET Scholarship holder <= -0.57 ET -1.13 < Mother's qualification <= -0.04 ET Curricular units 1st sem (evaluations) > 0.41 ET Debtor <= -0.36 ET Application order <= -0.55 ET Curricular units 1st sem (credited) <= -0.30 ET Curricular units 1st sem (enrolled) > -0.51 ET Father's qualification <= -1.26 ET Gender <= -0.74 ET Curricular units 2nd sem (credited) <= -0.28 ET Curricular units 2nd sem (enrolled) > -0.56 ET Application mode > 1.16 ET -0.28 < Father's occupation <= -0.16 ET Curricular units 2nd sem (grade) > 0.10 ET 0.07 < Curricular units 1st sem (grade) <= 0.57 ET Displaced <= -1.10 ET Previous qualification <= -0.35 ET Mother's occupation <= -0.07 ET -0.58 < Previous qualification (grade) <= 0.56 ET Unemployment rate <= 0.88 ET Curricular units 2nd sem (without evaluations) <= -0.20 ET Tuition fees up to date <= 0.37 ET Curricular units 1st sem (without evaluations) <= -0.20 ET Educational special needs <= -0.11 ET Inflation rate <= 0.12 ET GDP > 0.14 ALORS Enrolled
+</explication_xai>
+
+<explication_xai methode="Anchors" classe="Graduate" instance="791" precision="0.830" couverture="0.054">
+SI Curricular units 1st sem (evaluations) <= -0.55 ET Application mode <= -1.01 ET Admission grade > -0.07 ET Debtor <= -0.36 ET Age at enrollment <= -0.43 ET Curricular units 2nd sem (evaluations) <= 0.49 ET Father's occupation <= -0.08 ET Curricular units 1st sem (without evaluations) <= -0.20 ET Curricular units 2nd sem (without evaluations) <= -0.20 ET Marital status <= -0.29 ET Previous qualification <= -0.35 ET Curricular units 1st sem (credited) <= -0.30 ET Displaced <= 0.91 ALORS Graduate
+</explication_xai>
+
+<explication_xai methode="Anchors" classe="Dropout" instance="204" precision="0.965" couverture="0.053">
+SI Curricular units 2nd sem (approved) <= -0.81 ET Age at enrollment > -0.43 ET Curricular units 1st sem (approved) <= -0.55 ET Gender <= -0.74 ALORS Dropout
+</explication_xai>
+
+<explication_xai methode="Anchors" classe="Dropout" instance="723" precision="0.985" couverture="0.053">
+SI Curricular units 2nd sem (approved) <= -0.81 ET Curricular units 2nd sem (evaluations) <= -0.52 ET Curricular units 1st sem (enrolled) > -0.51 ET Curricular units 2nd sem (grade) <= 0.10 ALORS Dropout
+</explication_xai>
+
+<explication_xai methode="Anchors" classe="Dropout" instance="785" precision="0.991" couverture="0.048">
+SI Curricular units 2nd sem (approved) <= -0.81 ET Course > 0.34 ET Curricular units 2nd sem (grade) <= 0.10 ALORS Dropout
+</explication_xai>
+
+<explication_xai methode="Anchors" classe="Enrolled" instance="429" precision="0.743" couverture="0.000">
+SI Mother's occupation > -0.07 ET Curricular units 2nd sem (evaluations) > 0.49 ET Curricular units 2nd sem (approved) <= 0.19 ET -0.55 < Curricular units 1st sem (approved) <= 0.09 ET Curricular units 1st sem (evaluations) > -0.07 ET -0.56 < Age at enrollment <= 0.23 ET Unemployment rate <= -0.81 ET 0.18 < Course <= 0.34 ET 0.35 < Curricular units 1st sem (grade) <= 0.57 ET Curricular units 2nd sem (grade) > 0.10 ET Application order <= 0.21 ET Debtor <= -0.36 ET Curricular units 1st sem (credited) <= -0.30 ET Previous qualification <= -0.35 ET Marital status <= -0.29 ET Curricular units 2nd sem (credited) <= -0.28 ET -0.63 < Admission grade <= 0.55 ET Daytime/evening attendance <= 0.35 ET Gender <= 1.36 ET Tuition fees up to date <= 0.37 ET Scholarship holder <= -0.57 ET International <= -0.16 ET Curricular units 2nd sem (without evaluations) <= -0.20 ET -1.10 < Displaced <= 0.91 ET Previous qualification (grade) <= 0.56 ET Nacionality <= -0.13 ET Mother's qualification <= -1.13 ET Curricular units 1st sem (enrolled) > -0.11 ET Curricular units 2nd sem (enrolled) > -0.56 ET Educational special needs <= -0.11 ET Curricular units 1st sem (without evaluations) <= -0.20 ET Inflation rate <= 0.12 ET Father's qualification > -1.26 ALORS Enrolled
+</explication_xai>
+
+<explication_xai methode="Anchors" classe="Enrolled" instance="1162" precision="0.744" couverture="0.000">
+SI Mother's occupation > -0.07 ET Curricular units 2nd sem (evaluations) > 0.49 ET Curricular units 2nd sem (approved) <= 0.19 ET Curricular units 1st sem (approved) <= 0.09 ET Age at enrollment <= -0.56 ET Curricular units 1st sem (evaluations) > 0.41 ET 0.10 < Curricular units 2nd sem (grade) <= 0.38 ET Unemployment rate <= -0.81 ET Application order <= -0.55 ET Mother's qualification <= -1.13 ET Curricular units 1st sem (grade) > 0.57 ET -0.51 < Curricular units 1st sem (enrolled) <= 0.29 ET Gender <= -0.74 ET Previous qualification <= -0.35 ET -1.01 < Application mode <= -0.10 ET Marital status <= -0.29 ET Educational special needs <= -0.11 ET Father's occupation > -0.16 ET Daytime/evening attendance <= 0.35 ET Curricular units 1st sem (credited) <= -0.30 ET Previous qualification (grade) > 0.04 ET Admission grade > 0.55 ET Tuition fees up to date <= 0.37 ET Course > 0.11 ET Curricular units 2nd sem (credited) <= -0.28 ET Curricular units 2nd sem (without evaluations) <= -0.20 ET Father's qualification <= -1.26 ET Displaced <= -1.10 ET -0.67 < Inflation rate <= 0.12 ET GDP > 0.79 ET Scholarship holder <= -0.57 ET Curricular units 2nd sem (enrolled) <= -0.56 ET Curricular units 1st sem (without evaluations) > -0.20 ALORS Enrolled
+</explication_xai>
+
+<explication_xai methode="Anchors" classe="Graduate" instance="626" precision="0.981" couverture="0.032">
+SI Curricular units 2nd sem (approved) > 0.52 ET Curricular units 1st sem (grade) > 0.57 ET Scholarship holder > -0.57 ALORS Graduate
+</explication_xai>
+
+<explication_xai methode="Anchors" classe="Graduate" instance="198" precision="0.978" couverture="0.056">
+SI Curricular units 2nd sem (approved) > 0.52 ET Curricular units 2nd sem (grade) > 0.60 ET Age at enrollment <= -0.56 ALORS Graduate
+</explication_xai>
+
+<explication_xai methode="Anchors" classe="Graduate" instance="419" precision="0.978" couverture="0.139">
+SI Curricular units 2nd sem (approved) > 0.19 ET Scholarship holder > -0.57 ET Curricular units 1st sem (approved) > 0.09 ALORS Graduate
+</explication_xai>
+
+<explication_xai methode="Anchors" classe="Graduate" instance="587" precision="0.976" couverture="0.105">
+SI Curricular units 2nd sem (approved) > 0.19 ET Curricular units 2nd sem (grade) > 0.60 ET Age at enrollment <= -0.56 ALORS Graduate
+</explication_xai>
+
+<explication_xai methode="Contrefactuel" classe_origine="Enrolled" classe_visee="Graduate" instance="886">
+Curricular_units_2nd_sem_approved : -0.476 -> 3.279
+</explication_xai>
+
+<explication_xai methode="Contrefactuel" classe_origine="Dropout" classe_visee="Graduate" instance="391">
+Curricular_units_1st_sem_approved : -0.875 -> 0.741
+Curricular_units_2nd_sem_approved : -1.140 -> 0.315
+</explication_xai>
+
+<explication_xai methode="Contrefactuel" classe_origine="Dropout" classe_visee="Graduate" instance="740">
+Curricular_units_2nd_sem_approved : 0.519 -> 3.903
+</explication_xai>
+
+<explication_xai methode="Contrefactuel" classe_origine="Dropout" classe_visee="Graduate" instance="393">
+Curricular_units_2nd_sem_approved : 0.187 -> 4.915
+</explication_xai>
+
+<explication_xai methode="Contrefactuel" classe_origine="Enrolled" classe_visee="Graduate" instance="999">
+Curricular_units_2nd_sem_approved : -0.476 -> 2.907
+</explication_xai>
+
+<explication_xai methode="Contrefactuel" classe_origine="Graduate" classe_visee="Dropout" instance="791">
+Curricular_units_1st_sem_enrolled : -2.529 -> 0.380
+</explication_xai>
+
+<explication_xai methode="Contrefactuel" classe_origine="Dropout" classe_visee="Graduate" instance="204">
+Curricular_units_1st_sem_approved : -1.198 -> 6.439
+Curricular_units_2nd_sem_approved : -1.472 -> 4.813
+Curricular_units_2nd_sem_grade : -1.963 -> 1.413
+</explication_xai>
+
+<explication_xai methode="Contrefactuel" classe_origine="Dropout" classe_visee="Graduate" instance="723">
+Curricular_units_2nd_sem_approved : -1.472 -> 1.594
+</explication_xai>
+
+<explication_xai methode="Contrefactuel" classe_origine="Dropout" classe_visee="Graduate" instance="785">
+Curricular_units_1st_sem_approved : -1.198 -> 1.635
+Curricular_units_2nd_sem_approved : -1.472 -> 1.020
+</explication_xai>
+
+<explication_xai methode="Contrefactuel" classe_origine="Enrolled" classe_visee="Graduate" instance="429">
+Curricular_units_2nd_sem_approved : -0.808 -> 3.903
+</explication_xai>
+
+<explication_xai methode="Contrefactuel" classe_origine="Enrolled" classe_visee="Graduate" instance="1162">
+Curricular_units_2nd_sem_approved : -0.808 -> 4.481
+</explication_xai>
+
+<explication_xai methode="Contrefactuel" classe_origine="Graduate" classe_visee="Dropout" instance="626">
+Tuition_fees_up_to_date : 0.368 -> -0.470
+</explication_xai>
+
+<explication_xai methode="Contrefactuel" classe_origine="Graduate" classe_visee="Dropout" instance="198">
+Curricular_units_1st_sem_grade : 0.648 -> -2.127
+Curricular_units_2nd_sem_approved : 1.182 -> -1.351
+</explication_xai>
+
+<explication_xai methode="Contrefactuel" classe_origine="Graduate" classe_visee="Dropout" instance="419">
+Daytime_evening_attendance : 0.350 -> -0.495
+Tuition_fees_up_to_date : 0.368 -> -0.445
+</explication_xai>
+
+<explication_xai methode="Contrefactuel" classe_origine="Graduate" classe_visee="Dropout" instance="587">
+Curricular_units_2nd_sem_approved : 0.519 -> -1.201
+</explication_xai>

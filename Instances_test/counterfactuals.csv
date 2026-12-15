@@ -1,0 +1,16 @@
+Instance,Classe predite,Classe visee,Modifications
+886,Enrolled,Graduate,Curricular units 2nd sem (approved): -0.476 -> 3.279
+391,Dropout,Graduate,Curricular units 1st sem (approved): -0.875 -> 0.741; Curricular units 2nd sem (approved): -1.140 -> 0.315
+740,Dropout,Graduate,Curricular units 2nd sem (approved): 0.519 -> 3.903
+393,Dropout,Graduate,Curricular units 2nd sem (approved): 0.187 -> 4.915
+999,Enrolled,Graduate,Curricular units 2nd sem (approved): -0.476 -> 2.907
+791,Graduate,Dropout,Curricular units 1st sem (enrolled): -2.529 -> 0.380
+204,Dropout,Graduate,Curricular units 1st sem (approved): -1.198 -> 6.439; Curricular units 2nd sem (approved): -1.472 -> 4.813; Curricular units 2nd sem (grade): -1.963 -> 1.413
+723,Dropout,Graduate,Curricular units 2nd sem (approved): -1.472 -> 1.594
+785,Dropout,Graduate,Curricular units 1st sem (approved): -1.198 -> 1.635; Curricular units 2nd sem (approved): -1.472 -> 1.020
+429,Enrolled,Graduate,Curricular units 2nd sem (approved): -0.808 -> 3.903
+1162,Enrolled,Graduate,Curricular units 2nd sem (approved): -0.808 -> 4.481
+626,Graduate,Dropout,Tuition fees up to date: 0.368 -> -0.470
+198,Graduate,Dropout,Curricular units 1st sem (grade): 0.648 -> -2.127; Curricular units 2nd sem (approved): 1.182 -> -1.351
+419,Graduate,Dropout,Daytime/evening attendance: 0.350 -> -0.495; Tuition fees up to date: 0.368 -> -0.445
+587,Graduate,Dropout,Curricular units 2nd sem (approved): 0.519 -> -1.201
