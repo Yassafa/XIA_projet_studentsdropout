@@ -1,0 +1,10 @@
+pandas==3.1.0
+numpy==2.5.4
+scikit-learn==1.10.0
+xgboost==3.4.1
+seaborn==0.13.2
+matplotlib==3.11.2
+shap==0.54.1
+dice-ml==0.12
+anchor-explicanda==0.0.2.0
+ucimlrepo==0.0.7
